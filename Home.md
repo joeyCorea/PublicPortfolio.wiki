@@ -5,3 +5,7 @@
 
 * [classifying excessive alcohol consumption in high school students](https://www.kaggle.com/joeycorea/youth-alcohol-consumption-exec-summary)
 * [exploratory data analysis of Google Play Store reviews that have exposed potentially fraudulent reviews](https://www.kaggle.com/joeycorea/fishiness-implications-for-android-app-developers)
+
+## My only foray into R thus far
+
+* [PUBG Predict Player Ranking Competition](https://www.kaggle.com/joeycorea/the-good-the-bad-and-the-pubg)
