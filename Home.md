@@ -1,5 +1,5 @@
 # I am currently working on:
-* a podcast on developing focus, due mid-year 2021
+* a [podcast](https://soundcloud.com/thefulcrumpodcast) on finding the balance between focus and unfocus
 
 # Highlights:
 
