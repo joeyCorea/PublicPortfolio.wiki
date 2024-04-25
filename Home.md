@@ -1,8 +1,7 @@
 # I am currently working on:
-* a [podcast](https://soundcloud.com/thefulcrumpodcast) on finding the balance between focus and unfocus
+* [YouTube Summariser using GPT Vision, ChatGPT and YouTube API](https://github.com/joeyCorea/YouTube-Summariser/tree/master)
 
 # Highlights:
-
 * my three post series on data science implications and possible perils of your Facebook usage:
     * [The utility of Facebook](https://crazyabouthats.wordpress.com/2019/01/02/facebook-what-is-it-good-for-a-few-things-it-seems/)
     * [The Power of Data](https://crazyabouthats.wordpress.com/2019/02/03/on-the-power-of-data/)
