@@ -1,5 +1,5 @@
 # I am currently working on:
-* [Talking simply about data is harder than it looks])https://github.com/joeyCorea/aggregating-signal-away/blob/main/stop_aggregating_away_the_signal.ipynb)
+* [Talking simply about data is harder than it looks](https://github.com/joeyCorea/aggregating-signal-away/blob/main/stop_aggregating_away_the_signal.ipynb)
 * [YouTube Summariser using GPT Vision, ChatGPT and YouTube API](https://github.com/joeyCorea/YouTube-Summariser/tree/master)
 
 # Highlights:
