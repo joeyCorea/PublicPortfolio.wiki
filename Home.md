@@ -1,6 +1,6 @@
 # I am currently working on:
 * [Why your friends seem to be more popular than you](https://github.com/joeyCorea/friendship-paradox/blob/main/SNAP%20and%20the%20friendship%20paradox.ipynb) - a deep dive into the friendship paradox.
-* [Talking simply about data is harder than it looks](https://github.com/joeyCorea/aggregating-signal-away/blob/main/stop_aggregating_away_the_signal.ipynb)
+* [Talking simply about data is harder than it looks](https://github.com/joeyCorea/aggregating-signal-away/blob/main/stop_aggregating_away_the_signal.ipynb) - why you may not want to aggregate your data (at least, not so soon ...)
 
 
 # Highlights:
